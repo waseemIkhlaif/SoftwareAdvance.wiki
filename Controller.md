@@ -1,5 +1,5 @@
-# 1. Controllers 
-### >  CommunityGardensController.js
+ 
+### 1.  CommunityGardensController.js
 This code snippet defines an Express router for handling CRUD operations on "Community Gardens" using a model named CommunityGardens. The routes provided are:
 
 **Create a new garden (POST /)**
@@ -12,7 +12,7 @@ This code snippet defines an Express router for handling CRUD operations on "Com
 
 **Delete a garden (DELETE /:id)**
 
-### > CropControllers.js
+### 2. CropControllers.js
 This code snippet defines an Express router for handling CRUD operations on crops using a model named CropModel. The routes provided are:
 
 **Create a new crop (POST /)**
@@ -25,7 +25,7 @@ This code snippet defines an Express router for handling CRUD operations on crop
 
 **Delete a crop (DELETE /:id)**
 
-### > CropPlanController.js
+### 3. CropPlanController.js
 This code snippet defines an Express router for handling CRUD operations on crop plans using a model named CropPlanModel. The routes provided are:
 
 **Create a new crop plan (POST /)**
@@ -38,7 +38,7 @@ This code snippet defines an Express router for handling CRUD operations on crop
 
 **Delete a crop plan (DELETE /:id)**
 
-### >KnowledgeBaseController.js 
+### 4. KnowledgeBaseController.js 
 This code defines an Express router for handling CRUD operations on knowledge base entries using a model named KnowledgeBase. The routes provided are:
 
 **Create a new knowledge base entry (POST /)**
@@ -51,7 +51,7 @@ This code defines an Express router for handling CRUD operations on knowledge ba
 
 **Delete a knowledge base entry (DELETE /:id)**
 
-### > LogController.js
+### 5. LogController.js
 This code defines an Express router for handling CRUD operations on log entries using a model named log. The routes provided are:
 
 **Create a new log entry (POST /)**
@@ -64,7 +64,7 @@ This code defines an Express router for handling CRUD operations on log entries 
 
 **Delete a log entry (DELETE /:id)**
 
-### > PartnerController.js
+### 6. PartnerController.js
 This code defines an Express router for handling CRUD operations on partner entries using a model named Partner. The routes provided are:
 
 **Create a new partner entry (POST /)**
@@ -77,7 +77,7 @@ This code defines an Express router for handling CRUD operations on partner entr
 
 **Delete a partner entry (DELETE /:id)**
 
-### > PlotController.js
+### 7. PlotController.js
 This code defines an Express router for handling CRUD operations on plot entries using a model named Plots. The routes provided are:
 
 **Create a new plot (POST /)**
@@ -90,7 +90,7 @@ This code defines an Express router for handling CRUD operations on plot entries
 
 **Delete a plot (DELETE /:id)**
 
-### > ResourceExchangeController.js
+### 8. ResourceExchangeController.js
 This code defines an Express router for handling CRUD operations on resource exchange entries using a model named ResourceExchange. The routes provided are:
 
 **Create a new resource exchange (POST /)**
@@ -103,7 +103,7 @@ This code defines an Express router for handling CRUD operations on resource exc
 
 **Delete a resource exchange (DELETE /:id)**
 
-### > ResourseController.js
+### 9. ResourseController.js
 This Express router defines endpoints for managing resources using a ResourceModel. It provides CRUD operations to create, read, update, and delete resources.
 
 **Create a New Resource (POST /)**
@@ -116,7 +116,7 @@ This Express router defines endpoints for managing resources using a ResourceMod
 
 **Delete a Resource (DELETE /:id)**
 
-### > roleController.js
+### 10. roleController.js
 This Express router manages CRUD operations for roles using a roleModel, providing endpoints to create, read, update, and delete roles within an application.
 
 **Create a New Role (POST /)**
@@ -129,7 +129,7 @@ This Express router manages CRUD operations for roles using a roleModel, providi
 
 **Delete a Role (DELETE /:id)**
 
-### > SoilDataController.js
+### 11. SoilDataController.js
 Your Express router for managing SoilData operations looks well-structured and follows the typical CRUD operations for a RESTful API. Here's a summary of what each endpoint does:
 
 **Create New SoilData (POST /)**
@@ -142,7 +142,7 @@ Your Express router for managing SoilData operations looks well-structured and f
 
 **Delete SoilData (DELETE /:id)**
 
-### > UserController.js
+### 12. UserController.js
 Your Express router for managing user operations looks well-structured and follows the typical CRUD operations for a RESTful API. Here's a summary of what each endpoint does:
 
 **Create New User (POST /)**
@@ -155,7 +155,7 @@ Your Express router for managing user operations looks well-structured and follo
 
 **Delete User (DELETE /:id)**
 
-### > userRoleController.js
+### 13. userRoleController.js
 Your Express router for managing user roles (relations) looks well-structured and follows the typical CRUD operations for a RESTful API. Below is a summary of each endpoint and its functionality:
 
 **Create New Relation (POST /)**
@@ -166,7 +166,7 @@ Your Express router for managing user roles (relations) looks well-structured an
 
 **Delete Relation (DELETE /:id)**
 
-### > VolunteerActivitiesController.js
+### 14. VolunteerActivitiesController.js
 Your Express router for managing volunteer activities using VolunteerActivitiesModel appears well-structured and follows the standard CRUD operations for RESTful APIs. Below is a summary of each endpoint and its functionality:
 
 **Create New VolunteerActivity (POST /)**
@@ -179,7 +179,7 @@ Your Express router for managing volunteer activities using VolunteerActivitiesM
 
 **Delete VolunteerActivity (DELETE /:id)**
 
-### > VolunteerController.js
+### 15. VolunteerController.js
 Your Express router for managing volunteers using the VolunteerModel appears to be well-structured and follows the standard CRUD operations for RESTful APIs. Here's a summary of each endpoint and its functionality:
 
 **Create New Volunteer (POST /)**
@@ -192,7 +192,7 @@ Your Express router for managing volunteers using the VolunteerModel appears to 
 
 **Delete Volunteer (DELETE /:id)**
 
-### > VolunteerEventController.js
+### 16. VolunteerEventController.js
 Your Express router for managing VolunteerEvent entities using the VolunteerEventModel appears to be well-structured and follows the standard CRUD operations for RESTful APIs. Here's a breakdown of each endpoint and its functionality:
 
 **Create New VolunteerEvent (POST /)**
@@ -205,7 +205,7 @@ Your Express router for managing VolunteerEvent entities using the VolunteerEven
 
 **Delete VolunteerEvent (DELETE /:id)**
 
-### > WeatherDataController.js
+### 17. WeatherDataController.js
 Your Express router for managing WeatherData using the WeatherDataModel looks well-structured and follows the standard CRUD operations for RESTful APIs. Here's a breakdown of each endpoint and its functionality:
 
 **Create New WeatherData (POST /)**
@@ -219,4 +219,3 @@ Your Express router for managing WeatherData using the WeatherDataModel looks we
 **Delete WeatherData (DELETE /:id)**
 
 
-# 2. models
