@@ -131,5 +131,93 @@ This Express router manages CRUD operations for roles using a roleModel, providi
 
 **Delete a Role (DELETE /:id)**
 
+### > SoilDataController.js
+Your Express router for managing SoilData operations looks well-structured and follows the typical CRUD operations for a RESTful API. Here's a summary of what each endpoint does:
+
+**Create New SoilData (POST /)**
+
+**Get All SoilData (GET /)**
+
+**Get Single SoilData (GET /:id)**
+
+**Update SoilData (PUT /:id)**
+
+**Delete SoilData (DELETE /:id)**
+
+### > UserController.js
+Your Express router for managing user operations looks well-structured and follows the typical CRUD operations for a RESTful API. Here's a summary of what each endpoint does:
+
+**Create New User (POST /)**
+
+**Get All Users (GET /)**
+
+**Get Single User (GET /:id)**
+
+**Update User (PUT /:id)**
+
+**Delete User (DELETE /:id)**
+
+### > userRoleController.js
+Your Express router for managing user roles (relations) looks well-structured and follows the typical CRUD operations for a RESTful API. Below is a summary of each endpoint and its functionality:
+
+**Create New Relation (POST /)**
+
+**Get All Relations (GET /)**
+
+**Update Relation (PUT /:id)**
+
+**Delete Relation (DELETE /:id)**
+
+### > VolunteerActivitiesController.js
+Your Express router for managing volunteer activities using VolunteerActivitiesModel appears well-structured and follows the standard CRUD operations for RESTful APIs. Below is a summary of each endpoint and its functionality:
+
+**Create New VolunteerActivity (POST /)**
+
+**Get All VolunteerActivities (GET /)**
+
+**Get Single VolunteerActivity (GET /:id)**
+
+**Update VolunteerActivity (PUT /:id)**
+
+**Delete VolunteerActivity (DELETE /:id)**
+
+### > VolunteerController.js
+Your Express router for managing volunteers using the VolunteerModel appears to be well-structured and follows the standard CRUD operations for RESTful APIs. Here's a summary of each endpoint and its functionality:
+
+**Create New Volunteer (POST /)**
+
+**Get All Volunteers (GET /)**
+
+**Get Single Volunteer (GET /:id)**
+
+**Update Volunteer (PUT /:id)**
+
+**Delete Volunteer (DELETE /:id)**
+
+### > VolunteerEventController.js
+Your Express router for managing VolunteerEvent entities using the VolunteerEventModel appears to be well-structured and follows the standard CRUD operations for RESTful APIs. Here's a breakdown of each endpoint and its functionality:
+
+**Create New VolunteerEvent (POST /)**
+
+**Get All VolunteerEvents (GET /)**
+
+**Get Single VolunteerEvent (GET /:id)**
+
+**Update VolunteerEvent (PUT /:id)**
+
+**Delete VolunteerEvent (DELETE /:id)**
+
+### > WeatherDataController.js
+Your Express router for managing WeatherData using the WeatherDataModel looks well-structured and follows the standard CRUD operations for RESTful APIs. Here's a breakdown of each endpoint and its functionality:
+
+**Create New WeatherData (POST /)**
+
+**Get All WeatherData (GET /)**
+
+**Get Single WeatherData (GET /:id)**
+
+**Update WeatherData (PUT /:id)**
+
+**Delete WeatherData (DELETE /:id)**
 
 
