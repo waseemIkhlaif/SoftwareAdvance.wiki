@@ -1,6 +1,6 @@
 ## we have in our code
 
-1. # Controllers 
+# 1. Controllers 
 ### >  CommunityGardensController.js
 This code snippet defines an Express router for handling CRUD operations on "Community Gardens" using a model named CommunityGardens. The routes provided are:
 
@@ -221,3 +221,4 @@ Your Express router for managing WeatherData using the WeatherDataModel looks we
 **Delete WeatherData (DELETE /:id)**
 
 
+# 2. models
