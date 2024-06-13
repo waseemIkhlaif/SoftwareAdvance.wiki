@@ -1,3 +1,3 @@
-# GreenThumb Empowering Urban Gardening and Sustainable Living
+# GreenThumb
 
 General information about our project
