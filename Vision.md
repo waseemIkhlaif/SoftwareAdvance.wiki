@@ -1,0 +1,1 @@
+GreenThumb aims to empower urban gardening and sustainable living by creating a collaborative platform for individuals, communities, and organizations. Our project focuses on providing a robust backend API to facilitate resource sharing, crop planning, and knowledge exchange, integrating authoritative external data sources to enhance user decision-making.
