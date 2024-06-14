@@ -1,0 +1,1 @@
+The API is fully documented using Postman. Access the documentation [here](https://app.getpostman.com/join-team?invite_code=574945f9cd6666677c909af9a90f569d&target_code=e45898bffc75778917edf299e8aa3828)
