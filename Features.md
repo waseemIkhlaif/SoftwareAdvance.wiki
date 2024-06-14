@@ -1,4 +1,4 @@
-> Main Features:
+**> Main Features:**
 1. Community Gardens: A directory of community gardens, including their locations,
 available plots, and specific growing conditions (sunlight, soil type, etc.), allowing users to
 find and join local gardening initiatives.
@@ -14,7 +14,7 @@ events, and educational workshops, facilitating community collaboration.
 6. Local Partnership Integration: Integration with local nurseries, farms, and organizations
 to promote their products, services, and events.
 
-> Additional Features:
+**> Additional Features:**
 1. Weather and Climate Data: Integrate with weather APIs to provide accurate local climate
 data, enabling users to make informed decisions about planting schedules, watering
 needs, and crop suitability.
