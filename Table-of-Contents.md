@@ -2,7 +2,7 @@
 * Project Folders
 * [Features](https://github.com/waseemIkhlaif/SoftwareAdvance/wiki/Features)
 * [Technologies Used](https://github.com/waseemIkhlaif/SoftwareAdvance/wiki/Technologies-Used)
-* Getting Started 
+* [Getting Started](https://github.com/waseemIkhlaif/SoftwareAdvance/wiki/Getting-Started)
 * API Documentation 
 * Testing
 * Vision 
