@@ -4,6 +4,6 @@
 * [Technologies Used](https://github.com/waseemIkhlaif/SoftwareAdvance/wiki/Technologies-Used)
 * [Getting Started](https://github.com/waseemIkhlaif/SoftwareAdvance/wiki/Getting-Started)
 * [API Documentation](https://github.com/waseemIkhlaif/SoftwareAdvance/wiki/API-Documentation)
-* Testing
+* [Testing](https://github.com/waseemIkhlaif/SoftwareAdvance/wiki/Testing)
 * Vision 
 
